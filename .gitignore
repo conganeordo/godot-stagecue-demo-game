@@ -1,0 +1,10 @@
+/.godot/
+/.godot-path
+/dist/
+/evidence/
+/upstream/
+/export_presets.local.cfg
+*.log
+*.tmp
+harbor-demo.cfg*
+harbor-test-*.cfg*
